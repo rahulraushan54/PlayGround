@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Rahul & Sakshi — The Barrier Quest</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div class="brand"><span class="heart">♥</span><span>RAHUL <i>&</i> SAKSHI</span></div>
+      <div class="hud">
+        <div class="hud-item"><small>SCORE</small><strong id="score">000</strong></div>
+        <div class="hud-item"><small>LIVES</small><strong id="lives">♥ ♥ ♥</strong></div>
+      </div>
+    </header>
+
+    <section class="stage-wrap">
+      <div class="stage-title">
+        <span id="levelTag">STAGE 01</span>
+        <h1 id="levelTitle">Cross the Sunset Lake</h1>
+      </div>
+
+      <canvas id="game" width="960" height="540" aria-label="Barrier game"></canvas>
+
+      <div id="startScreen" class="overlay">
+        <div class="panel start-panel">
+          <div class="eyebrow">A LOVE QUEST</div>
+          <h2>Break Every<br/>Barrier</h2>
+          <p>Guide Rahul to Sakshi through 3 challenges.</p>
+          <button id="startBtn" class="primary-btn"><span>START JOURNEY</span><b>→</b></button>
+        </div>
+      </div>
+
+      <div id="messageScreen" class="overlay hidden">
+        <div class="panel">
+          <div id="messageEyebrow" class="eyebrow">STAGE CLEARED</div>
+          <h2 id="messageTitle">Beautiful!</h2>
+          <p id="messageText"></p>
+          <button id="nextBtn" class="primary-btn"><span>NEXT STAGE</span><b>→</b></button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="controls">
+      <div class="key-help"><span class="key">A</span><span class="key">D</span><small>MOVE</small></div>
+      <button id="jumpBtn" class="jump-btn"><span>JUMP</span><small>SPACE</small></button>
+      <div class="key-help"><span class="key">R</span><small>RESTART</small></div>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

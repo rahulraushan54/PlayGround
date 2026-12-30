@@ -5,9 +5,9 @@ const levelTag=document.getElementById('levelTag'),levelTitle=document.getElemen
 let level=0,running=false,lives=3,speed=0,distance=0,roadOffset=0,playerX=0,boost=false,last=0,invincible=0;
 const keys={};
 const stages=[
- {title:'Sunset Highway',tag:'STAGE 01',sky:'#efb0a1',road:'#3c454e',side:'#d9a16a',goal:900,traffic:5},
- {title:'Mountain Expressway',tag:'STAGE 02',sky:'#9db9d3',road:'#37445a',side:'#718c64',goal:1100,traffic:7},
- {title:'The Forever Finish',tag:'STAGE 03',sky:'#e0a0ae',road:'#343842',side:'#bc7181',goal:1300,traffic:9}
+ {title:'Jaynagar Outskirts',tag:'STAGE 01 · BIHAR',sky:'#efb0a1',road:'#3c454e',side:'#d9a16a',goal:900,traffic:5},
+ {title:'Madhubani Highway',tag:'STAGE 02 · BIHAR',sky:'#9db9d3',road:'#37445a',side:'#718c64',goal:1100,traffic:7},
+ {title:'Mithouli Finish',tag:'STAGE 03 · MADHUBANI',sky:'#e0a0ae',road:'#343842',side:'#bc7181',goal:1300,traffic:9}
 ];
 let traffic=[];
 function resetStage(){distance=0;speed=0;playerX=0;traffic=[];const s=stages[level];for(let i=0;i<s.traffic;i++)traffic.push({lane:(i%3-1)+((Math.random()-.5)*.15),z:120+i*180/s.traffic+Math.random()*120,passed:false});levelTag.textContent=s.tag;levelTitle.textContent=s.title}
